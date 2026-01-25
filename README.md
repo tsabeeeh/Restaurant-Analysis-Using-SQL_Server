@@ -4,6 +4,7 @@
 Database Management & Business Insights with SQL Server
 
 📌 Project Overview
+
 This project focuses on analyzing restaurant order data to help management understand customer preferences, optimize the menu, and increase profitability. Using SQL Server, I performed deep-dive analysis on order volumes, item popularity, and customer spending habits.
 
 🛠️ Tech Stack
