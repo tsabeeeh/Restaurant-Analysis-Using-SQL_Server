@@ -80,4 +80,4 @@ Use Code Blocks: Ensure your SQL snippets are wrapped in backticks (```sql) so G
 
 LinkedIn: https://linkedin.com/in/tsabeh-hamed-data-analyst
 
-Email: tsabehamed@gmail.com
+Email: tsabehhamed@gmail.com
